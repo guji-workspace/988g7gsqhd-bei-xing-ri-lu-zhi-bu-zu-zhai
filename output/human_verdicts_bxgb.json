@@ -1,0 +1,1282 @@
+[
+ {
+  "instance_id": "v2:bxgb:3:11:11",
+  "char": "鳳",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 11,
+  "slot": 11,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000071",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "鳳",
+   "reading": "鳳"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:11:12",
+  "char": "棲",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 11,
+  "slot": 12,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000072",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "棲",
+   "reading": "棲"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:11:14",
+  "char": "餞",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 11,
+  "slot": 14,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000073",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "餞",
+   "reading": "餞"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:12:13",
+  "char": "途",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 12,
+  "slot": 13,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000074",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "途",
+   "reading": "途"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:12:7",
+  "char": "周",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 12,
+  "slot": 7,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000075",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "周",
+   "reading": "周"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:12:9",
+  "char": "甫",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 12,
+  "slot": 9,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000076",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "甫",
+   "reading": "甫"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:13:11",
+  "char": "别",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 13,
+  "slot": 11,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000077",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "别",
+   "reading": "别"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:13:15",
+  "char": "閣",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 13,
+  "slot": 15,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000078",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "閣",
+   "reading": "閣"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:13:6",
+  "char": "晚",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 13,
+  "slot": 6,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000079",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "晚",
+   "reading": "晚"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:13:7",
+  "char": "晴",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 13,
+  "slot": 7,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000080",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "晴",
+   "reading": "晴"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:13:9",
+  "char": "甫",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 13,
+  "slot": 9,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000081",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "甫",
+   "reading": "甫"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:15:9",
+  "char": "別",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 15,
+  "slot": 9,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000082",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "別",
+   "reading": "別"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:16:13",
+  "char": "壽",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 16,
+  "slot": 13,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000083",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "壽",
+   "reading": "壽"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:16:14",
+  "char": "寧",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 16,
+  "slot": 14,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000084",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "寧",
+   "reading": "寧"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:16:17",
+  "char": "甫",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 16,
+  "slot": 17,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000085",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "甫",
+   "reading": "甫"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:16:18",
+  "char": "繼",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 16,
+  "slot": 18,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000086",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "繼",
+   "reading": "繼"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:16:20",
+  "char": "飲",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 16,
+  "slot": 20,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000087",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "飲",
+   "reading": "飲"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:16:9",
+  "char": "𤂸",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 16,
+  "slot": 9,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000088",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "𤂸",
+   "reading": "𤂸"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:17:4",
+  "char": "嚴",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 17,
+  "slot": 4,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000089",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "嚴",
+   "reading": "嚴"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:18:21",
+  "char": "荆",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 18,
+  "slot": 21,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000090",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "荆",
+   "reading": "荆"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:1:1",
+  "char": "北",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 1,
+  "slot": 1,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000091",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "北",
+   "reading": "北"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:1:2",
+  "char": "行",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 1,
+  "slot": 2,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000094",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "行",
+   "reading": "行"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:1:3",
+  "char": "日",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 1,
+  "slot": 3,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000097",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "日",
+   "reading": "日"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:1:4",
+  "char": "錄",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 1,
+  "slot": 4,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000098",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "錄",
+   "reading": "錄"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:1:5",
+  "char": "上",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 1,
+  "slot": 5,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000099",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "上",
+   "reading": "上"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:2:10",
+  "char": "宋",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 2,
+  "slot": 10,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000100",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "宋",
+   "reading": "宋"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:2:13",
+  "char": "樓",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 2,
+  "slot": 13,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000101",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "樓",
+   "reading": "樓"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:2:16",
+  "char": "鑰",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 2,
+  "slot": 16,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000102",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "鑰",
+   "reading": "鑰"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:2:19",
+  "char": "𢰅",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 2,
+  "slot": 19,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000103",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "𢰅",
+   "reading": "𢰅"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:1",
+  "char": "乾",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 1,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000104",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "乾",
+   "reading": "乾"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:10",
+  "char": "日",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 10,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000105",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "日",
+   "reading": "日"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:11",
+  "char": "辛",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 11,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000106",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "辛",
+   "reading": "辛"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:12",
+  "char": "卯",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 12,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000107",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "卯",
+   "reading": "卯"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:13",
+  "char": "邸",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 13,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000108",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "邸",
+   "reading": "邸"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:14",
+  "char": "報",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 14,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000109",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "報",
+   "reading": "報"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:15",
+  "char": "仲",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 15,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000110",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "仲",
+   "reading": "仲"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:16",
+  "char": "舅",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 16,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000111",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "舅",
+   "reading": "舅"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:17",
+  "char": "侍",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 17,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000112",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "侍",
+   "reading": "侍"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:2",
+  "char": "道",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 2,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000113",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "道",
+   "reading": "道"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:20",
+  "char": "賀",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 20,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000114",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "賀",
+   "reading": "賀"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:3",
+  "char": "五",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 3,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000115",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "五",
+   "reading": "五"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:4",
+  "char": "年",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 4,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000116",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "年",
+   "reading": "年"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:5",
+  "char": "己",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 5,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000117",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "己",
+   "reading": "己"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:6",
+  "char": "丑",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 6,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000118",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "丑",
+   "reading": "丑"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:7",
+  "char": "十",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 7,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000119",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "十",
+   "reading": "十"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:8",
+  "char": "月",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 8,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000120",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "月",
+   "reading": "月"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:3:9",
+  "char": "九",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 3,
+  "slot": 9,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000121",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "九",
+   "reading": "九"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:4:2",
+  "char": "曾",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 4,
+  "slot": 2,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000122",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "曾",
+   "reading": "曾"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:4:5",
+  "char": "覿",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 4,
+  "slot": 5,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000123",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "覿",
+   "reading": "覿"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:5:12",
+  "char": "辟",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 5,
+  "slot": 12,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000124",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "辟",
+   "reading": "辟"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:5:6",
+  "char": "興",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 5,
+  "slot": 6,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000125",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "興",
+   "reading": "興"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:6:3",
+  "char": "游",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 6,
+  "slot": 3,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000126",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "游",
+   "reading": "游"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:6:4",
+  "char": "南",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 6,
+  "slot": 4,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000127",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "南",
+   "reading": "南"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:7:7",
+  "char": "俶",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 7,
+  "slot": 7,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000128",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "俶",
+   "reading": "俶"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:7:8",
+  "char": "裝",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 7,
+  "slot": 8,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000129",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "裝",
+   "reading": "裝"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:8:2",
+  "char": "一",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 8,
+  "slot": 2,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000130",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "一",
+   "reading": "一"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:3:9:4",
+  "char": "乙",
+  "admitted_at": "2026-09-16T22:16:23+00:00",
+  "book": "bxgb",
+  "page": 3,
+  "col": 9,
+  "slot": 4,
+  "evidence": {
+   "event": "evt_bxgb-dev_set-decide_000131",
+   "batch": "bxgb-dev_set-decide",
+   "conversion": false,
+   "shape": "乙",
+   "reading": "乙"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:1:17",
+  "char": "蔣",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 1,
+  "slot": 17,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000005",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "蔣",
+   "reading": "蔣"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:1:6",
+  "char": "晴",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 1,
+  "slot": 6,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000007",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "晴",
+   "reading": "晴"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:2:20",
+  "char": "縱",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 2,
+  "slot": 20,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000009",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "縱",
+   "reading": "縱"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:2:4",
+  "char": "候",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 2,
+  "slot": 4,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000010",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "候",
+   "reading": "候"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:2:6",
+  "char": "甫",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 2,
+  "slot": 6,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000011",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "甫",
+   "reading": "甫"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:3:17",
+  "char": "罋",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 3,
+  "slot": 17,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000012",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "罋",
+   "reading": "罋"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:3:6",
+  "char": "鄉",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 3,
+  "slot": 6,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000013",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "鄉",
+   "reading": "鄉"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:4:10",
+  "char": "嚴",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 4,
+  "slot": 10,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000014",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "嚴",
+   "reading": "嚴"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:4:15",
+  "char": "嚴",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 4,
+  "slot": 15,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000015",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "嚴",
+   "reading": "嚴"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:4:6",
+  "char": "巖",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 4,
+  "slot": 6,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000016",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "巖",
+   "reading": "巖"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:4:8",
+  "char": "巖",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 4,
+  "slot": 8,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000017",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "巖",
+   "reading": "巖"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:4:9",
+  "char": "烏",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 4,
+  "slot": 9,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000018",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "烏",
+   "reading": "烏"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:5:18",
+  "char": "玉",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 5,
+  "slot": 18,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000019",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "玉",
+   "reading": "玉"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:5:19",
+  "char": "虛",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 5,
+  "slot": 19,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000020",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "虛",
+   "reading": "虛"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:5:3",
+  "char": "鳥",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 5,
+  "slot": 3,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000021",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "鳥",
+   "reading": "鳥"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:6:13",
+  "char": "僕",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 6,
+  "slot": 13,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000022",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "僕",
+   "reading": "僕"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:6:15",
+  "char": "曰",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 6,
+  "slot": 15,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000023",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "曰",
+   "reading": "曰"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:6:18",
+  "char": "暘",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 6,
+  "slot": 18,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000024",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "暘",
+   "reading": "暘"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:6:19",
+  "char": "谷",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 6,
+  "slot": 19,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000025",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "谷",
+   "reading": "谷"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:6:6",
+  "char": "筍",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 6,
+  "slot": 6,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000026",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "筍",
+   "reading": "筍"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:7:15",
+  "char": "轉",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 7,
+  "slot": 15,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000027",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "轉",
+   "reading": "轉"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:7:4",
+  "char": "扣",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 7,
+  "slot": 4,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000028",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "扣",
+   "reading": "扣"
+  }
+ },
+ {
+  "instance_id": "v2:bxgb:4:8:8",
+  "char": "帶",
+  "admitted_at": "2026-09-16T23:08:33+00:00",
+  "book": "bxgb",
+  "page": 4,
+  "col": 8,
+  "slot": 8,
+  "evidence": {
+   "event": "evt_bxgb-1-30-decide_000029",
+   "batch": "bxgb-1-30-decide",
+   "conversion": false,
+   "shape": "帶",
+   "reading": "帶"
+  }
+ }
+]

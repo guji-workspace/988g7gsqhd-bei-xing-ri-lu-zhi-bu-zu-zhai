@@ -1,0 +1,26 @@
+# 与 96mid1ogzk 那本同一套纪律：可再生的不进 git，人产出的必进 git。
+# 路径相对本书目录（嵌套 .gitignore）。
+# ⚠️ gitignore 不认行尾注释——注释只能单独成行，2026-09-20 迁入时因此把 22,068 个
+#    cache/products 文件误提交了一次，靠 amend 撤回。
+
+# 库索引与它的备份：998 MB 一个，GitHub 单文件限 100 MB。
+# 真源是 output/glyph_store/（2026-09-25 起进 git），db 由它 rebuild。
+output/glyph.db
+output/glyph.db.bak-*
+output/*.sqlite-journal
+
+# 派生产物：可重算
+__pycache__/
+*.pyc
+.venv/
+# 列图与图块（151 MB）
+cache/
+# 数值产物（93 MB），`guji pipeline` 重算
+products/
+products_snap/   # guji snapshot 冻结的产物快照，可重做（并行分工 §三·2）
+# 整页二值副本，`guji binarize` 重算
+binarized/
+# 一次性日志与对勘 JSON
+reports/bxgb/*.log
+reports/bxgb/*.log.err
+reports/bxgb/collation_*.json
