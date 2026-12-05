@@ -1,0 +1,2387 @@
+{
+ "n_human_exemplars": 1023,
+ "stat": {
+  "无铁证:分数不够": 15202,
+  "一致": 2315,
+  "无铁证:两个人裁字都像": 366,
+  "冲突": 87,
+  "无铁证:形近对家未入人裁库": 309,
+  "同字异形": 3
+ },
+ "rows": [
+  {
+   "id": "bxgb:3:13:11",
+   "kind": "冲突",
+   "cur": "别",
+   "reading": null,
+   "channel": "human",
+   "iron": "別",
+   "cov": 0.9956,
+   "second": 0.8988,
+   "matched": null,
+   "cands": [
+    [
+     "別",
+     0.9956
+    ],
+    [
+     "剝",
+     0.8988
+    ],
+    [
+     "周",
+     0.8693
+    ],
+    [
+     "川",
+     0.8511
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:3:15:9",
+   "kind": "冲突",
+   "cur": "別",
+   "reading": null,
+   "channel": "human",
+   "iron": "别",
+   "cov": 0.9935,
+   "second": 0.9857,
+   "matched": null,
+   "cands": [
+    [
+     "别",
+     0.9935
+    ],
+    [
+     "別",
+     0.9857
+    ],
+    [
+     "周",
+     0.9038
+    ],
+    [
+     "剝",
+     0.8973
+    ],
+    [
+     "肥",
+     0.8824
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:4:1:7",
+   "kind": "冲突",
+   "cur": "早",
+   "reading": null,
+   "channel": "dual",
+   "iron": "皁",
+   "cov": 0.9927,
+   "second": 0.9448,
+   "matched": null,
+   "cands": [
+    [
+     "皁",
+     0.9927
+    ],
+    [
+     "畢",
+     0.9448
+    ],
+    [
+     "寧",
+     0.9237
+    ],
+    [
+     "宰",
+     0.8861
+    ],
+    [
+     "軍",
+     0.8581
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:4:4:7",
+   "kind": "冲突",
+   "cur": "白",
+   "reading": null,
+   "channel": "dual",
+   "iron": "曰",
+   "cov": 0.995,
+   "second": 0.9211,
+   "matched": null,
+   "cands": [
+    [
+     "曰",
+     0.995
+    ],
+    [
+     "回",
+     0.9211
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:4:6:5",
+   "kind": "冲突",
+   "cur": "石",
+   "reading": null,
+   "channel": "dual",
+   "iron": "右",
+   "cov": 0.9925,
+   "second": 0.8896,
+   "matched": null,
+   "cands": [
+    [
+     "右",
+     0.9925
+    ],
+    [
+     "有",
+     0.8896
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:4:9:7",
+   "kind": "冲突",
+   "cur": "石",
+   "reading": null,
+   "channel": "dual",
+   "iron": "右",
+   "cov": 0.9907,
+   "second": 0.8825,
+   "matched": null,
+   "cands": [
+    [
+     "右",
+     0.9907
+    ],
+    [
+     "有",
+     0.8825
+    ],
+    [
+     "苕",
+     0.8756
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:4:14:7",
+   "kind": "冲突",
+   "cur": "下",
+   "reading": null,
+   "channel": "dual",
+   "iron": "丁",
+   "cov": 0.9913,
+   "second": 0.9616,
+   "matched": null,
+   "cands": [
+    [
+     "丁",
+     0.9913
+    ],
+    [
+     "千",
+     0.9616
+    ],
+    [
+     "于",
+     0.9447
+    ],
+    [
+     "王",
+     0.9125
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:4:17:13",
+   "kind": "冲突",
+   "cur": "石",
+   "reading": null,
+   "channel": "dual",
+   "iron": "右",
+   "cov": 0.9963,
+   "second": 0.9032,
+   "matched": "v2:bxgb:40:8:2",
+   "cands": [
+    [
+     "右",
+     0.9963
+    ],
+    [
+     "有",
+     0.9032
+    ],
+    [
+     "兀",
+     0.851
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:5:18:2",
+   "kind": "冲突",
+   "cur": "去",
+   "reading": null,
+   "channel": "dual",
+   "iron": "主",
+   "cov": 0.9512,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "主",
+     0.9512
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:6:13:4",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9965,
+   "second": 0.9711,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9965
+    ],
+    [
+     "五",
+     0.9711
+    ],
+    [
+     "主",
+     0.9697
+    ],
+    [
+     "至",
+     0.9318
+    ],
+    [
+     "王",
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:8:19:17",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9938,
+   "second": 0.9886,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9938
+    ],
+    [
+     "主",
+     0.9886
+    ],
+    [
+     "五",
+     0.949
+    ],
+    [
+     "至",
+     0.9362
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:9:5:19",
+   "kind": "冲突",
+   "cur": "州",
+   "reading": null,
+   "channel": "dual",
+   "iron": "川",
+   "cov": 0.9538,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "川",
+     0.9538
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:9:6:1",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "human",
+   "iron": "八",
+   "cov": 0.9618,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9618
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:9:12:7",
+   "kind": "冲突",
+   "cur": "早",
+   "reading": null,
+   "channel": "dual",
+   "iron": "皁",
+   "cov": 0.9932,
+   "second": 0.942,
+   "matched": null,
+   "cands": [
+    [
+     "皁",
+     0.9932
+    ],
+    [
+     "畢",
+     0.942
+    ],
+    [
+     "寧",
+     0.9199
+    ],
+    [
+     "犀",
+     0.8852
+    ],
+    [
+     "毘",
+     0.8628
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:9:16:18",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9951,
+   "second": 0.9864,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9951
+    ],
+    [
+     "主",
+     0.9864
+    ],
+    [
+     "五",
+     0.9517
+    ],
+    [
+     "至",
+     0.9027
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:10:5:5",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9985,
+   "second": 0.9816,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9985
+    ],
+    [
+     "主",
+     0.9816
+    ],
+    [
+     "五",
+     0.9573
+    ],
+    [
+     "至",
+     0.9316
+    ],
+    [
+     "王",
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:10:6:16",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9926,
+   "second": 0.9709,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9926
+    ],
+    [
+     "主",
+     0.9709
+    ],
+    [
+     "五",
+     0.9479
+    ],
+    [
+     "至",
+     0.9196
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:10:15:8",
+   "kind": "冲突",
+   "cur": "文",
+   "reading": null,
+   "channel": "dual",
+   "iron": "又",
+   "cov": 0.9685,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "又",
+     0.9685
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:10:19:5",
+   "kind": "冲突",
+   "cur": "州",
+   "reading": null,
+   "channel": "dual",
+   "iron": "川",
+   "cov": 0.9541,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "川",
+     0.9541
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:12:8:21",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "human",
+   "iron": "玉",
+   "cov": 0.9969,
+   "second": 0.973,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9969
+    ],
+    [
+     "主",
+     0.973
+    ],
+    [
+     "至",
+     0.9282
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:12:9:11",
+   "kind": "冲突",
+   "cur": "早",
+   "reading": null,
+   "channel": "dual",
+   "iron": "皁",
+   "cov": 0.9934,
+   "second": 0.9449,
+   "matched": null,
+   "cands": [
+    [
+     "皁",
+     0.9934
+    ],
+    [
+     "畢",
+     0.9449
+    ],
+    [
+     "寧",
+     0.9243
+    ],
+    [
+     "烏",
+     0.892
+    ],
+    [
+     "宰",
+     0.8892
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:12:14:18",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9968,
+   "second": 0.9578,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9968
+    ],
+    [
+     "五",
+     0.9578
+    ],
+    [
+     "主",
+     0.9362
+    ],
+    [
+     "至",
+     0.924
+    ],
+    [
+     "工",
+     0.8708
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:13:15:5",
+   "kind": "冲突",
+   "cur": "井",
+   "reading": null,
+   "channel": "dual",
+   "iron": "幷",
+   "cov": 0.9925,
+   "second": 0.9816,
+   "matched": null,
+   "cands": [
+    [
+     "幷",
+     0.9925
+    ],
+    [
+     "并",
+     0.9816
+    ],
+    [
+     "舁",
+     0.9254
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:14:12:10",
+   "kind": "冲突",
+   "cur": "上",
+   "reading": null,
+   "channel": "dual",
+   "iron": "土",
+   "cov": 0.9965,
+   "second": 0.989,
+   "matched": "v2:bxgb:25:9:17",
+   "cands": [
+    [
+     "土",
+     0.9965
+    ],
+    [
+     "上",
+     0.989
+    ],
+    [
+     "工",
+     0.928
+    ],
+    [
+     "主",
+     0.9089
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:15:2:18",
+   "kind": "冲突",
+   "cur": "井",
+   "reading": null,
+   "channel": "dual",
+   "iron": "并",
+   "cov": 0.9905,
+   "second": 0.9892,
+   "matched": null,
+   "cands": [
+    [
+     "并",
+     0.9905
+    ],
+    [
+     "幷",
+     0.9892
+    ],
+    [
+     "莊",
+     0.8724
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:15:15:14",
+   "kind": "冲突",
+   "cur": "木",
+   "reading": null,
+   "channel": "dual",
+   "iron": "水",
+   "cov": 0.9923,
+   "second": 0.9397,
+   "matched": null,
+   "cands": [
+    [
+     "水",
+     0.9923
+    ],
+    [
+     "太",
+     0.9397
+    ],
+    [
+     "米",
+     0.9167
+    ],
+    [
+     "朱",
+     0.9074
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:16:3:15",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9955,
+   "second": 0.9782,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9955
+    ],
+    [
+     "主",
+     0.9782
+    ],
+    [
+     "至",
+     0.9162
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:16:4:15",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9941,
+   "second": 0.9487,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9941
+    ],
+    [
+     "主",
+     0.9487
+    ],
+    [
+     "五",
+     0.9428
+    ],
+    [
+     "至",
+     0.8939
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:16:6:1",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9921,
+   "second": 0.9645,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9921
+    ],
+    [
+     "主",
+     0.9645
+    ],
+    [
+     "五",
+     0.9455
+    ],
+    [
+     "至",
+     0.873
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:16:14:21",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9943,
+   "second": 0.9624,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9943
+    ],
+    [
+     "主",
+     0.9624
+    ],
+    [
+     "五",
+     0.9501
+    ],
+    [
+     "至",
+     0.9131
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:17:13:1",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_replace",
+   "iron": "八",
+   "cov": 0.9684,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9684
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:17:13:18",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.9938,
+   "second": 0.9386,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9938
+    ],
+    [
+     "內",
+     0.9386
+    ],
+    [
+     "太",
+     0.899
+    ],
+    [
+     "入",
+     0.899
+    ],
+    [
+     "夫",
+     0.8784
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:18:1:12",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.9923,
+   "second": 0.896,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9923
+    ],
+    [
+     "入",
+     0.896
+    ],
+    [
+     "太",
+     0.8828
+    ],
+    [
+     "夫",
+     0.8762
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:18:2:10",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.99,
+   "second": 0.9165,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.99
+    ],
+    [
+     "入",
+     0.9165
+    ],
+    [
+     "夫",
+     0.9037
+    ],
+    [
+     "太",
+     0.8831
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:18:15:3",
+   "kind": "冲突",
+   "cur": "生",
+   "reading": null,
+   "channel": "dual",
+   "iron": "主",
+   "cov": 0.9755,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "主",
+     0.9755
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:18:17:16",
+   "kind": "冲突",
+   "cur": "旦",
+   "reading": null,
+   "channel": "human",
+   "iron": "且",
+   "cov": 0.9951,
+   "second": 0.886,
+   "matched": null,
+   "cands": [
+    [
+     "且",
+     0.9951
+    ],
+    [
+     "𠀉",
+     0.886
+    ],
+    [
+     "旦",
+     0.8756
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:19:1:8",
+   "kind": "冲突",
+   "cur": "粟",
+   "reading": null,
+   "channel": "dual",
+   "iron": "栗",
+   "cov": 0.9926,
+   "second": 0.947,
+   "matched": null,
+   "cands": [
+    [
+     "栗",
+     0.9926
+    ],
+    [
+     "棄",
+     0.947
+    ],
+    [
+     "藥",
+     0.9366
+    ],
+    [
+     "吏",
+     0.9333
+    ],
+    [
+     "稾",
+     0.9278
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:20:1:17",
+   "kind": "冲突",
+   "cur": "义",
+   "reading": null,
+   "channel": "human",
+   "iron": "又",
+   "cov": 0.979,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "又",
+     0.979
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:22:7:7",
+   "kind": "冲突",
+   "cur": "州",
+   "reading": null,
+   "channel": "dual",
+   "iron": "川",
+   "cov": 0.9511,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "川",
+     0.9511
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:22:19:16",
+   "kind": "同字异形",
+   "cur": "丘",
+   "reading": null,
+   "channel": "match_replace",
+   "iron": "𠀉",
+   "cov": 0.9932,
+   "second": 0.8619,
+   "matched": null,
+   "cands": [
+    [
+     "𠀉",
+     0.9932
+    ],
+    [
+     "且",
+     0.8619
+    ],
+    [
+     "五",
+     0.8563
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:23:2:7",
+   "kind": "冲突",
+   "cur": "州",
+   "reading": null,
+   "channel": "dual",
+   "iron": "川",
+   "cov": 0.9522,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "川",
+     0.9522
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:23:14:17",
+   "kind": "冲突",
+   "cur": "州",
+   "reading": null,
+   "channel": "dual",
+   "iron": "川",
+   "cov": 0.9782,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "川",
+     0.9782
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:23:17:6",
+   "kind": "冲突",
+   "cur": "古",
+   "reading": null,
+   "channel": "dual",
+   "iron": "百",
+   "cov": 0.9514,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "百",
+     0.9514
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:24:3:1",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.9903,
+   "second": 0.8991,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9903
+    ],
+    [
+     "入",
+     0.8991
+    ],
+    [
+     "凡",
+     0.8645
+    ],
+    [
+     "太",
+     0.8506
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:24:4:8",
+   "kind": "冲突",
+   "cur": "州",
+   "reading": null,
+   "channel": "dual",
+   "iron": "川",
+   "cov": 0.9527,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "川",
+     0.9527
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:26:5:3",
+   "kind": "冲突",
+   "cur": "幷",
+   "reading": null,
+   "channel": "human",
+   "iron": "并",
+   "cov": 0.9911,
+   "second": 0.9634,
+   "matched": null,
+   "cands": [
+    [
+     "并",
+     0.9911
+    ],
+    [
+     "幷",
+     0.9634
+    ],
+    [
+     "舁",
+     0.8942
+    ],
+    [
+     "帶",
+     0.8663
+    ],
+    [
+     "昇",
+     0.862
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:26:15:7",
+   "kind": "冲突",
+   "cur": "自",
+   "reading": null,
+   "channel": "human",
+   "iron": "目",
+   "cov": 0.9988,
+   "second": 0.9591,
+   "matched": null,
+   "cands": [
+    [
+     "目",
+     0.9988
+    ],
+    [
+     "回",
+     0.9591
+    ],
+    [
+     "冒",
+     0.893
+    ],
+    [
+     "國",
+     0.8636
+    ],
+    [
+     "日",
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:26:16:1",
+   "kind": "冲突",
+   "cur": "早",
+   "reading": null,
+   "channel": "dual",
+   "iron": "皁",
+   "cov": 0.9956,
+   "second": 0.9395,
+   "matched": null,
+   "cands": [
+    [
+     "皁",
+     0.9956
+    ],
+    [
+     "畢",
+     0.9395
+    ],
+    [
+     "寧",
+     0.9274
+    ],
+    [
+     "犀",
+     0.8894
+    ],
+    [
+     "軍",
+     0.866
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:26:18:17",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9927,
+   "second": 0.9426,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9927
+    ],
+    [
+     "主",
+     0.9426
+    ],
+    [
+     "至",
+     0.8946
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:27:16:9",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.9944,
+   "second": 0.8875,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9944
+    ],
+    [
+     "入",
+     0.8875
+    ],
+    [
+     "夫",
+     0.8557
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:28:12:20",
+   "kind": "冲突",
+   "cur": "石",
+   "reading": null,
+   "channel": "dual",
+   "iron": "右",
+   "cov": 0.9909,
+   "second": 0.9144,
+   "matched": null,
+   "cands": [
+    [
+     "右",
+     0.9909
+    ],
+    [
+     "有",
+     0.9144
+    ],
+    [
+     "百",
+     0.882
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:31:13:5",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9943,
+   "second": 0.9699,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9943
+    ],
+    [
+     "主",
+     0.9699
+    ],
+    [
+     "五",
+     0.9462
+    ],
+    [
+     "至",
+     0.936
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:32:17:19",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.9907,
+   "second": 0.9051,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9907
+    ],
+    [
+     "入",
+     0.9051
+    ],
+    [
+     "太",
+     0.8934
+    ],
+    [
+     "尺",
+     0.8757
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:33:9:18",
+   "kind": "冲突",
+   "cur": "早",
+   "reading": null,
+   "channel": "dual",
+   "iron": "皁",
+   "cov": 0.9903,
+   "second": 0.9382,
+   "matched": null,
+   "cands": [
+    [
+     "皁",
+     0.9903
+    ],
+    [
+     "畢",
+     0.9382
+    ],
+    [
+     "犀",
+     0.9126
+    ],
+    [
+     "寧",
+     0.9024
+    ],
+    [
+     "軍",
+     0.8963
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:34:3:9",
+   "kind": "冲突",
+   "cur": "石",
+   "reading": null,
+   "channel": "dual",
+   "iron": "右",
+   "cov": 0.9917,
+   "second": 0.8914,
+   "matched": null,
+   "cands": [
+    [
+     "右",
+     0.9917
+    ],
+    [
+     "有",
+     0.8914
+    ],
+    [
+     "百",
+     0.8571
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:34:8:10",
+   "kind": "冲突",
+   "cur": "石",
+   "reading": null,
+   "channel": "dual",
+   "iron": "右",
+   "cov": 0.9935,
+   "second": 0.9045,
+   "matched": null,
+   "cands": [
+    [
+     "右",
+     0.9935
+    ],
+    [
+     "有",
+     0.9045
+    ],
+    [
+     "百",
+     0.8799
+    ],
+    [
+     "苕",
+     0.8795
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:34:11:4",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.9916,
+   "second": 0.9064,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9916
+    ],
+    [
+     "入",
+     0.9064
+    ],
+    [
+     "夫",
+     0.8933
+    ],
+    [
+     "太",
+     0.8747
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:34:11:17",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.9918,
+   "second": 0.9083,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9918
+    ],
+    [
+     "入",
+     0.9083
+    ],
+    [
+     "夫",
+     0.8929
+    ],
+    [
+     "尺",
+     0.8615
+    ],
+    [
+     "太",
+     0.8548
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:35:5:4",
+   "kind": "同字异形",
+   "cur": "既",
+   "reading": null,
+   "channel": "match_replace",
+   "iron": "旣",
+   "cov": 0.9731,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "旣",
+     0.9731
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:36:5:5",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.9948,
+   "second": 0.9001,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9948
+    ],
+    [
+     "入",
+     0.9001
+    ],
+    [
+     "夫",
+     0.8644
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:37:8:3",
+   "kind": "冲突",
+   "cur": "上",
+   "reading": null,
+   "channel": "dual",
+   "iron": "土",
+   "cov": 0.9943,
+   "second": 0.981,
+   "matched": null,
+   "cands": [
+    [
+     "土",
+     0.9943
+    ],
+    [
+     "上",
+     0.981
+    ],
+    [
+     "工",
+     0.9399
+    ],
+    [
+     "主",
+     0.9245
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:39:4:8",
+   "kind": "冲突",
+   "cur": "上",
+   "reading": null,
+   "channel": "dual",
+   "iron": "土",
+   "cov": 0.9989,
+   "second": 0.9871,
+   "matched": "v2:bxgb:25:9:17",
+   "cands": [
+    [
+     "土",
+     0.9989
+    ],
+    [
+     "上",
+     0.9871
+    ],
+    [
+     "工",
+     0.9455
+    ],
+    [
+     "主",
+     0.9223
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:39:15:20",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9954,
+   "second": 0.9738,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9954
+    ],
+    [
+     "主",
+     0.9738
+    ],
+    [
+     "五",
+     0.9527
+    ],
+    [
+     "至",
+     0.9291
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:40:2:14",
+   "kind": "冲突",
+   "cur": "上",
+   "reading": null,
+   "channel": "dual",
+   "iron": "土",
+   "cov": 0.9923,
+   "second": 0.9533,
+   "matched": null,
+   "cands": [
+    [
+     "土",
+     0.9923
+    ],
+    [
+     "上",
+     0.9533
+    ],
+    [
+     "工",
+     0.9315
+    ],
+    [
+     "主",
+     0.9077
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:40:15:13",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9988,
+   "second": 0.9881,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9988
+    ],
+    [
+     "主",
+     0.9881
+    ],
+    [
+     "五",
+     0.9599
+    ],
+    [
+     "至",
+     0.9291
+    ],
+    [
+     "王",
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:40:18:10",
+   "kind": "冲突",
+   "cur": "上",
+   "reading": null,
+   "channel": "dual",
+   "iron": "土",
+   "cov": 0.9939,
+   "second": 0.9777,
+   "matched": null,
+   "cands": [
+    [
+     "土",
+     0.9939
+    ],
+    [
+     "上",
+     0.9777
+    ],
+    [
+     "工",
+     0.9402
+    ],
+    [
+     "主",
+     0.9185
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:41:2:5",
+   "kind": "冲突",
+   "cur": "石",
+   "reading": null,
+   "channel": "dual",
+   "iron": "右",
+   "cov": 0.9774,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "右",
+     0.9774
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:41:13:5",
+   "kind": "冲突",
+   "cur": "卻",
+   "reading": null,
+   "channel": "human",
+   "iron": "却",
+   "cov": 0.9913,
+   "second": 0.9859,
+   "matched": null,
+   "cands": [
+    [
+     "却",
+     0.9913
+    ],
+    [
+     "卻",
+     0.9859
+    ],
+    [
+     "䣛",
+     0.8951
+    ],
+    [
+     "細",
+     0.889
+    ],
+    [
+     "衞",
+     0.8872
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:42:15:21",
+   "kind": "冲突",
+   "cur": "上",
+   "reading": null,
+   "channel": "dual",
+   "iron": "土",
+   "cov": 0.9968,
+   "second": 0.9891,
+   "matched": "v2:bxgb:25:9:17",
+   "cands": [
+    [
+     "土",
+     0.9968
+    ],
+    [
+     "上",
+     0.9891
+    ],
+    [
+     "工",
+     0.9456
+    ],
+    [
+     "主",
+     0.9292
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:42:18:8",
+   "kind": "冲突",
+   "cur": "衛",
+   "reading": null,
+   "channel": "context",
+   "iron": "衞",
+   "cov": 0.9854,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "衞",
+     0.9854
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:44:11:1",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9902,
+   "second": 0.9553,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9902
+    ],
+    [
+     "主",
+     0.9553
+    ],
+    [
+     "五",
+     0.9214
+    ],
+    [
+     "至",
+     0.9142
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:45:4:11",
+   "kind": "冲突",
+   "cur": "甘",
+   "reading": null,
+   "channel": "dual",
+   "iron": "廿",
+   "cov": 0.9592,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "廿",
+     0.9592
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:45:12:9",
+   "kind": "冲突",
+   "cur": "上",
+   "reading": null,
+   "channel": "dual",
+   "iron": "土",
+   "cov": 0.995,
+   "second": 0.984,
+   "matched": null,
+   "cands": [
+    [
+     "土",
+     0.995
+    ],
+    [
+     "上",
+     0.984
+    ],
+    [
+     "工",
+     0.9359
+    ],
+    [
+     "主",
+     0.9151
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:45:14:15",
+   "kind": "同字异形",
+   "cur": "丘",
+   "reading": null,
+   "channel": "match_replace",
+   "iron": "𠀉",
+   "cov": 0.9761,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "𠀉",
+     0.9761
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:46:3:14",
+   "kind": "冲突",
+   "cur": "州",
+   "reading": null,
+   "channel": "dual",
+   "iron": "川",
+   "cov": 0.9502,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "川",
+     0.9502
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:46:13:21",
+   "kind": "冲突",
+   "cur": "文",
+   "reading": null,
+   "channel": "dual",
+   "iron": "又",
+   "cov": 0.9515,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "又",
+     0.9515
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:47:8:10",
+   "kind": "冲突",
+   "cur": "上",
+   "reading": null,
+   "channel": "dual",
+   "iron": "土",
+   "cov": 0.9938,
+   "second": 0.9756,
+   "matched": null,
+   "cands": [
+    [
+     "土",
+     0.9938
+    ],
+    [
+     "上",
+     0.9756
+    ],
+    [
+     "工",
+     0.9488
+    ],
+    [
+     "主",
+     0.9224
+    ],
+    [
+     "𠀉",
+     0.8731
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:47:16:10",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "human",
+   "iron": "玉",
+   "cov": 0.9931,
+   "second": 0.9799,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9931
+    ],
+    [
+     "主",
+     0.9799
+    ],
+    [
+     "五",
+     0.9536
+    ],
+    [
+     "至",
+     0.9321
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:48:4:5",
+   "kind": "冲突",
+   "cur": "未",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "宋",
+   "cov": 0.9947,
+   "second": 0.9821,
+   "matched": null,
+   "cands": [
+    [
+     "宋",
+     0.9947
+    ],
+    [
+     "朱",
+     0.9821
+    ],
+    [
+     "夫",
+     0.9556
+    ],
+    [
+     "太",
+     0.934
+    ],
+    [
+     "永",
+     0.9113
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:48:14:10",
+   "kind": "冲突",
+   "cur": "車",
+   "reading": null,
+   "channel": "dual",
+   "iron": "軍",
+   "cov": 0.9901,
+   "second": 0.939,
+   "matched": null,
+   "cands": [
+    [
+     "軍",
+     0.9901
+    ],
+    [
+     "寧",
+     0.939
+    ],
+    [
+     "皇",
+     0.9261
+    ],
+    [
+     "皁",
+     0.9237
+    ],
+    [
+     "韋",
+     0.9158
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:48:17:8",
+   "kind": "冲突",
+   "cur": "聞",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "間",
+   "cov": 0.9905,
+   "second": 0.9843,
+   "matched": null,
+   "cands": [
+    [
+     "間",
+     0.9905
+    ],
+    [
+     "閭",
+     0.9843
+    ],
+    [
+     "開",
+     0.9822
+    ],
+    [
+     "閒",
+     0.9761
+    ],
+    [
+     "閣",
+     0.9667
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:49:1:2",
+   "kind": "冲突",
+   "cur": "早",
+   "reading": null,
+   "channel": "dual",
+   "iron": "皁",
+   "cov": 0.993,
+   "second": 0.9481,
+   "matched": null,
+   "cands": [
+    [
+     "皁",
+     0.993
+    ],
+    [
+     "畢",
+     0.9481
+    ],
+    [
+     "寧",
+     0.9154
+    ],
+    [
+     "犀",
+     0.9114
+    ],
+    [
+     "宰",
+     0.9044
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:50:2:5",
+   "kind": "冲突",
+   "cur": "壬",
+   "reading": null,
+   "channel": "dual",
+   "iron": "主",
+   "cov": 0.9653,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "主",
+     0.9653
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:50:8:12",
+   "kind": "冲突",
+   "cur": "井",
+   "reading": null,
+   "channel": "dual",
+   "iron": "并",
+   "cov": 0.9952,
+   "second": 0.9884,
+   "matched": null,
+   "cands": [
+    [
+     "并",
+     0.9952
+    ],
+    [
+     "幷",
+     0.9884
+    ],
+    [
+     "舁",
+     0.9407
+    ],
+    [
+     "昇",
+     0.8983
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:51:11:8",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.9911,
+   "second": 0.9011,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9911
+    ],
+    [
+     "入",
+     0.9011
+    ],
+    [
+     "夫",
+     0.8748
+    ],
+    [
+     "太",
+     0.8626
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:51:16:4",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.9956,
+   "second": 0.9766,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.9956
+    ],
+    [
+     "主",
+     0.9766
+    ],
+    [
+     "五",
+     0.9353
+    ],
+    [
+     "至",
+     0.9204
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:51:19:5",
+   "kind": "冲突",
+   "cur": "入",
+   "reading": null,
+   "channel": "match_ref",
+   "iron": "八",
+   "cov": 0.9933,
+   "second": 0.9129,
+   "matched": null,
+   "cands": [
+    [
+     "八",
+     0.9933
+    ],
+    [
+     "入",
+     0.9129
+    ],
+    [
+     "夫",
+     0.892
+    ],
+    [
+     "又",
+     0.8639
+    ],
+    [
+     "太",
+     0.8585
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:54:5:10",
+   "kind": "冲突",
+   "cur": "止",
+   "reading": null,
+   "channel": "dual",
+   "iron": "土",
+   "cov": 0.953,
+   "second": 0.0,
+   "matched": null,
+   "cands": [
+    [
+     "土",
+     0.953
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:55:3:15",
+   "kind": "冲突",
+   "cur": "王",
+   "reading": null,
+   "channel": "dual",
+   "iron": "玉",
+   "cov": 0.998,
+   "second": 0.9782,
+   "matched": null,
+   "cands": [
+    [
+     "玉",
+     0.998
+    ],
+    [
+     "主",
+     0.9782
+    ],
+    [
+     "五",
+     0.9439
+    ],
+    [
+     "至",
+     0.8928
+    ],
+    [
+     "王",
+     0.0
+    ]
+   ]
+  },
+  {
+   "id": "bxgb:55:4:1",
+   "kind": "冲突",
+   "cur": "早",
+   "reading": null,
+   "channel": "dual",
+   "iron": "皁",
+   "cov": 0.9933,
+   "second": 0.944,
+   "matched": null,
+   "cands": [
+    [
+     "皁",
+     0.9933
+    ],
+    [
+     "畢",
+     0.944
+    ],
+    [
+     "寧",
+     0.9178
+    ],
+    [
+     "犀",
+     0.8855
+    ],
+    [
+     "毘",
+     0.8574
+    ]
+   ]
+  }
+ ]
+}

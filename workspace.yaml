@@ -1,0 +1,5 @@
+# 控制台 URL 上露出来的工作区 id（`/<ws>/<book>/step/...`）。
+# 不给就退回目录名——本仓目录名是 `<book-index id>-<书名>`，整串中文进 URL 太长，
+# 这里固定成短 id，沿用旧仓 beixing-guben-workspace 时代的叫法，控制台书签不用改。
+# 见 open-guji-cv `console/routers/workspace.py::_ws_id`。
+id: beixing-guben
