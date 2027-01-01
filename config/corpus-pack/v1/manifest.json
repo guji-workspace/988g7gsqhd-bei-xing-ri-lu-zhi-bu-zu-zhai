@@ -1,0 +1,19 @@
+{
+ "corpus_version": 1,
+ "created": "2026-10-19",
+ "built_with": {
+  "cv_version": "0.4.6",
+  "cv_commit": "de7e3503"
+ },
+ "note": "北行首个语料库版本，钉底库 b1（v0.4.6）",
+ "base": 1,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/beixingrilu_jiaoduiben.txt",
+   "size": 68461,
+   "sha256": "cb8fbbf46c364f44589020cb7c4ec12e8dd868b55421513a3f95f741608faa9c"
+  }
+ ]
+}

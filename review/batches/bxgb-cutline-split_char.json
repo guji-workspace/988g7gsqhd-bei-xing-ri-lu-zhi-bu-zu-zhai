@@ -1,0 +1,19 @@
+{
+ "id": "bxgb-cutline-split_char",
+ "title": "bxgb-cutline-split_char",
+ "step": "row_segment",
+ "kind": "cutline",
+ "book": null,
+ "transport": "server",
+ "url": null,
+ "shard": null,
+ "cards_ref": null,
+ "n_cards": 0,
+ "options": [],
+ "status": "harvested",
+ "created_at": 1789696671.7503238,
+ "harvested_at": null,
+ "n_events": 6,
+ "n_consumed": 6,
+ "notes": "控制台直连裁决自动登记"
+}

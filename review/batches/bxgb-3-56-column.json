@@ -1,0 +1,19 @@
+{
+ "id": "bxgb-3-56-column",
+ "title": "bxgb-3-56-column",
+ "step": "column_warp",
+ "kind": "column_band",
+ "book": null,
+ "transport": "server",
+ "url": null,
+ "shard": null,
+ "cards_ref": null,
+ "n_cards": 0,
+ "options": [],
+ "status": "harvested",
+ "created_at": 1789677346.527807,
+ "harvested_at": null,
+ "n_events": 0,
+ "n_consumed": 0,
+ "notes": "控制台直连裁决自动登记"
+}

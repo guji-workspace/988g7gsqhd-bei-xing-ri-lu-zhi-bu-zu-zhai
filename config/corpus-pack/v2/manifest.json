@@ -1,0 +1,19 @@
+{
+ "corpus_version": 2,
+ "created": "2026-10-30",
+ "built_with": {
+  "cv_version": "0.5.31",
+  "cv_commit": "31b4147c"
+ },
+ "note": "北行 v2：校對本去掉页码行、校记行、圈码和攻媿集卷题，重锚第45页",
+ "base": 16,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/beixingrilu_jiaoduiben.txt",
+   "size": 67819,
+   "sha256": "8b3b1a1faebba3183ad557e4c6a64e61d7456b2889fb31e3d7252418b3f8b0b3"
+  }
+ ]
+}

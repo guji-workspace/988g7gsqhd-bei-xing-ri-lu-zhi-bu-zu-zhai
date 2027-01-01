@@ -1,0 +1,19 @@
+{
+ "id": "bxgb-cutline-blocking",
+ "title": "bxgb-cutline-blocking",
+ "step": "row_segment",
+ "kind": "cutline",
+ "book": null,
+ "transport": "server",
+ "url": null,
+ "shard": null,
+ "cards_ref": null,
+ "n_cards": 0,
+ "options": [],
+ "status": "harvested",
+ "created_at": 1789588265.0645828,
+ "harvested_at": null,
+ "n_events": 133,
+ "n_consumed": 133,
+ "notes": "控制台直连裁决自动登记"
+}

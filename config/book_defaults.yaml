@@ -1,0 +1,5 @@
+# 全书共用的身份与册号（2026-11-02 A31，统一册号，见 cv open_guji_cv/core/volume_id.py）
+book_id: 988g7gsqhd
+book_title: 北行日錄（清乾隆道光間長塘鮑氏刊知不足齋叢書之一）
+book_edition: zbzzc-keben
+volume_width: 1          # 全书册数定位数（用户 11-27）

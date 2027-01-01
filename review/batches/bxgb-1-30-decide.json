@@ -1,0 +1,19 @@
+{
+ "id": "bxgb-1-30-decide",
+ "title": "bxgb-1-30-decide",
+ "step": "seed_admit",
+ "kind": "confirm",
+ "book": null,
+ "transport": "server",
+ "url": null,
+ "shard": null,
+ "cards_ref": null,
+ "n_cards": 0,
+ "options": [],
+ "status": "harvested",
+ "created_at": 1789600113.258103,
+ "harvested_at": null,
+ "n_events": 76,
+ "n_consumed": 76,
+ "notes": "控制台直连裁决自动登记"
+}

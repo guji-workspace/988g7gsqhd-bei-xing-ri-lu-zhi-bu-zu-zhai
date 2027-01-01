@@ -3,3 +3,4 @@
 # 这里固定成短 id，沿用旧仓 beixing-guben-workspace 时代的叫法，控制台书签不用改。
 # 见 open-guji-cv `console/routers/workspace.py::_ws_id`。
 id: beixing-guben
+storage: git   # 书仓为真源（12-31）；去掉这行回 D1 模式
